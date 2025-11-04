@@ -1,0 +1,44 @@
+version: "3.8"
+
+services:
+  filestore-bot:
+    image: roronoaz/joyboy:latest
+    container_name: filestore-bot
+    restart: unless-stopped
+    environment:
+      TG_BOT_TOKEN: ""
+      APP_ID: ""
+      API_HASH: ""
+      CHANNEL_ID: ""
+      OWNER: ""
+      OWNER_ID: ""
+      PORT: "8001"
+      DATABASE_URL: ""
+      DATABASE_NAME: "Cluster0"
+      FSUB_LINK_EXPIRY: "0"
+      BAN_SUPPORT: "https://t.me/CodeflixSupport"
+      TG_BOT_WORKERS: "200"
+      START_PIC: "https://telegra.ph/file/ec17880d61180d3312d6a.jpg"
+      FORCE_PIC: "https://telegra.ph/file/e292b12890b8b4b9dcbd1.jpg"
+      LINKSHORTX_API: "5b2908ac9710e83f0a4186a74c25ca3e728faac6"
+      URLSHORTX_API: "ae4abffd8c135cee1691bf9bfef4dd9ee45d64cb"
+      SHORTLINK_URL: "https://urlshortx.io"
+      SHORTLINK_API: "ae4abffd8c135cee1691bf9bfef4dd9ee45d64cb"
+      TUT_VID: "https://t.me/hwdownload/3"
+      SHORTENER_PIC: "https://telegra.ph/file/ec17880d61180d3312d6a.jpg"
+      START_MESSAGE: "<b>ʜᴇʟʟᴏ {mention}...</b>"
+      FORCE_SUB_MESSAGE: "ʜᴇʟʟᴏ {mention}..."
+      CUSTOM_CAPTION: "<b>• ʙʏ @nova_flix</b>"
+      PROTECT_CONTENT: "False"
+      DISABLE_CHANNEL_BUTTON: "False"
+      OWNER_TAG: "rohit_1888"
+      UPI_ID: "rohit23pnb@axl"
+      QR_PIC: "https://telegra.ph/file/3e83c69804826b3cba066-16cffa90cd682570da.jpg"
+      SCREENSHOT_URL: "t.me/rohit_1888"
+      PRICE1: "0 rs"
+      PRICE2: "60 rs"
+      PRICE3: "150 rs"
+      PRICE4: "280 rs"
+      PRICE5: "550 rs"
+    ports:
+      - "8001:8001"
